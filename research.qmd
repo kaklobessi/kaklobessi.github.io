@@ -31,31 +31,3 @@ This paper analyzes the revenue-pollution relationship by revisiting the Environ
 <summary>Abstract</summary>
 The cashew sector has been booming in Côte d'Ivoire for the last three years. In the face of international competition, it appeared important to improve the performance of producers in order to maintain the comparative advantages of Côte d'Ivoire. In this perspective, the agricultural advisory project was set up to train cashew farmers in good practices. This study aims to evaluate the impact of this project on their performance in terms of returns. The data used for the analysis come from the survey conducted by the National Agency for Rural Development (ANADER). The average effect was estimated through the propensity score matching method by using the kernel method. The results reveal that the advice and training support of cashew producers has led to a significant increase in yield of 22.4% on average.
 </details>
-
-
-## Citation Metrics
-
-*Source: [Google Scholar](https://scholar.google.com/citations?user=LH6CiwUAAAAJ&hl=en)*
-
-```{ojs}
-//| echo: false
-gs = await fetch("citations_gs.json").then(r => r.json())
-
-// Summary cards
-html`
-<div style="display:flex; gap:1.5rem; margin-bottom:1.8rem; flex-wrap:wrap;">
-  <div style="background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;">
-    <div style="font-size:2rem; font-weight:700;">${gs.total_citations}</div>
-    <div style="font-size:0.82rem; opacity:0.85;">Total Citations</div>
-  </div>
-  <div style="background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;">
-    <div style="font-size:2rem; font-weight:700;">${gs.h_index}</div>
-    <div style="font-size:0.82rem; opacity:0.85;">h-index</div>
-  </div>
-  <div style="background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;">
-    <div style="font-size:2rem; font-weight:700;">${gs.i10_index}</div>
-    <div style="font-size:0.82rem; opacity:0.85;">i10-index</div>
-  </div>
-</div>`
-
-```

@@ -21,41 +21,6 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
 </style>
 
 
@@ -107,8 +72,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     "search-label": "Search"
   }
 }</script>
-<script type="module" src="site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
-<link href="site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
 <meta name="google-site-verification" content="SvmyFWn3Jif2EbxAUtl1iCyAvJrpDGBnFYFy-8HgIkw">
 
 
@@ -389,60 +352,11 @@ Abstract
 </summary>
 The cashew sector has been booming in Côte d’Ivoire for the last three years. In the face of international competition, it appeared important to improve the performance of producers in order to maintain the comparative advantages of Côte d’Ivoire. In this perspective, the agricultural advisory project was set up to train cashew farmers in good practices. This study aims to evaluate the impact of this project on their performance in terms of returns. The data used for the analysis come from the survey conducted by the National Agency for Rural Development (ANADER). The average effect was estimated through the propensity score matching method by using the kernel method. The results reveal that the advice and training support of cashew producers has led to a significant increase in yield of 22.4% on average.
 </details>
-</section>
-<section id="citation-metrics" class="level2">
-<h2 class="anchored" data-anchor-id="citation-metrics">Citation Metrics</h2>
-<p><em>Source: <a href="https://scholar.google.com/citations?user=LH6CiwUAAAAJ&amp;hl=en">Google Scholar</a></em></p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="42" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 41;"><span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a>gs <span class="op">=</span> <span class="cf">await</span> <span class="fu">fetch</span>(<span class="st">"citations_gs.json"</span>)<span class="op">.</span><span class="fu">then</span>(r <span class="kw">=&gt;</span> r<span class="op">.</span><span class="fu">json</span>())</span>
-<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a><span class="co">// Summary cards</span></span>
-<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a><span class="fu">html</span><span class="vs">`</span></span>
-<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;div style="display:flex; gap:1.5rem; margin-bottom:1.8rem; flex-wrap:wrap;"&gt;</span></span>
-<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;div style="background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;"&gt;</span></span>
-<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;div style="font-size:2rem; font-weight:700;"&gt;</span><span class="sc">${</span>gs<span class="op">.</span><span class="at">total_citations</span><span class="sc">}</span><span class="vs">&lt;/div&gt;</span></span>
-<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;div style="font-size:0.82rem; opacity:0.85;"&gt;Total Citations&lt;/div&gt;</span></span>
-<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;/div&gt;</span></span>
-<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;div style="background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;"&gt;</span></span>
-<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;div style="font-size:2rem; font-weight:700;"&gt;</span><span class="sc">${</span>gs<span class="op">.</span><span class="at">h_index</span><span class="sc">}</span><span class="vs">&lt;/div&gt;</span></span>
-<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;div style="font-size:0.82rem; opacity:0.85;"&gt;h-index&lt;/div&gt;</span></span>
-<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;/div&gt;</span></span>
-<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;div style="background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;"&gt;</span></span>
-<span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;div style="font-size:2rem; font-weight:700;"&gt;</span><span class="sc">${</span>gs<span class="op">.</span><span class="at">i10_index</span><span class="sc">}</span><span class="vs">&lt;/div&gt;</span></span>
-<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;div style="font-size:0.82rem; opacity:0.85;"&gt;i10-index&lt;/div&gt;</span></span>
-<span id="cb1-58"><a href="#cb1-58" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;/div&gt;</span></span>
-<span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;/div&gt;`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-display">
-<div>
-<div id="ojs-cell-1-1" data-nodetype="declaration">
-
-</div>
-</div>
-</div>
-<div class="cell-output cell-output-display">
-<div>
-<div id="ojs-cell-1-2" data-nodetype="expression">
-
-</div>
-</div>
-</div>
-</div>
 
 
 </section>
 
 </main> <!-- /main -->
-<script type="ojs-module-contents">
-eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6ImdzID0gYXdhaXQgZmV0Y2goXCJjaXRhdGlvbnNfZ3MuanNvblwiKS50aGVuKHIgPT4gci5qc29uKCkpXG5cbi8vIFN1bW1hcnkgY2FyZHNcbmh0bWxgXG48ZGl2IHN0eWxlPVwiZGlzcGxheTpmbGV4OyBnYXA6MS41cmVtOyBtYXJnaW4tYm90dG9tOjEuOHJlbTsgZmxleC13cmFwOndyYXA7XCI+XG4gIDxkaXYgc3R5bGU9XCJiYWNrZ3JvdW5kOiMwMDIzNjY7IGNvbG9yOndoaXRlOyBib3JkZXItcmFkaXVzOjhweDsgcGFkZGluZzoxcmVtIDEuOHJlbTsgdGV4dC1hbGlnbjpjZW50ZXI7XCI+XG4gICAgPGRpdiBzdHlsZT1cImZvbnQtc2l6ZToycmVtOyBmb250LXdlaWdodDo3MDA7XCI+JHtncy50b3RhbF9jaXRhdGlvbnN9PC9kaXY+XG4gICAgPGRpdiBzdHlsZT1cImZvbnQtc2l6ZTowLjgycmVtOyBvcGFjaXR5OjAuODU7XCI+VG90YWwgQ2l0YXRpb25zPC9kaXY+XG4gIDwvZGl2PlxuICA8ZGl2IHN0eWxlPVwiYmFja2dyb3VuZDojMDAyMzY2OyBjb2xvcjp3aGl0ZTsgYm9yZGVyLXJhZGl1czo4cHg7IHBhZGRpbmc6MXJlbSAxLjhyZW07IHRleHQtYWxpZ246Y2VudGVyO1wiPlxuICAgIDxkaXYgc3R5bGU9XCJmb250LXNpemU6MnJlbTsgZm9udC13ZWlnaHQ6NzAwO1wiPiR7Z3MuaF9pbmRleH08L2Rpdj5cbiAgICA8ZGl2IHN0eWxlPVwiZm9udC1zaXplOjAuODJyZW07IG9wYWNpdHk6MC44NTtcIj5oLWluZGV4PC9kaXY+XG4gIDwvZGl2PlxuICA8ZGl2IHN0eWxlPVwiYmFja2dyb3VuZDojMDAyMzY2OyBjb2xvcjp3aGl0ZTsgYm9yZGVyLXJhZGl1czo4cHg7IHBhZGRpbmc6MXJlbSAxLjhyZW07IHRleHQtYWxpZ246Y2VudGVyO1wiPlxuICAgIDxkaXYgc3R5bGU9XCJmb250LXNpemU6MnJlbTsgZm9udC13ZWlnaHQ6NzAwO1wiPiR7Z3MuaTEwX2luZGV4fTwvZGl2PlxuICAgIDxkaXYgc3R5bGU9XCJmb250LXNpemU6MC44MnJlbTsgb3BhY2l0eTowLjg1O1wiPmkxMC1pbmRleDwvZGl2PlxuICA8L2Rpdj5cbjwvZGl2PmBcblxuIn1dfQ==
-</script>
-<script type="module">
-if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
-window._ojs.paths.runtimeToDoc = "../..";
-window._ojs.paths.runtimeToRoot = "../..";
-window._ojs.paths.docToRoot = "";
-window._ojs.selfContained = false;
-window._ojs.runtime.interpretFromScriptTags();
-</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
