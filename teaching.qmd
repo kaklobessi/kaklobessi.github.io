@@ -3,6 +3,10 @@ title: "Teaching"
 description-meta: "Teaching by Kodjo Aklobessi: economics and mathematics for economics at Université de Montréal, and applied statistical computing (Stata, R, Python) at Université de Kara."
 ---
 
+::: {.callout-note appearance="simple"}
+**Étudiants du cours ECN 1160D :** [prendre un rendez-vous Zoom de 10 minutes](ecn1160d.qmd).
+:::
+
 ## Université de Montréal
 
 **Lecturer**

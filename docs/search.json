@@ -7,67 +7,18 @@
     "text": "Applied projects at the intersection of data, development, and public policy.\nMy time at the World Bank introduced me to the art (and occasional frustration) of targeting: getting the right resources to the right households, in the right place. Working with tools like the PMT, SWIFT, SWIFT-Plus, PTI, and the Relative Wealth Index convinced me that better spatial targeting is not just a technical problem, but a policy imperative. Since then, I have been somewhat obsessed with building sharper, more actionable tools at the intersection of data, geospatial analysis, and social policy. What you find here are a few of those experiments, the kind that tend to happen when an economist has free time and a laptop.\n\n\n  \n  \n\n    \n      Poverty and Spatial Targeting Tool for Togo\n    \n    \n      Spatial Analysis  ·  Public Policy  ·  2025\n    \n    \n      A composite priority index combining census, satellite, and geospatial data to rank cantons and neighborhoods in Togo by poverty and vulnerability, supporting evidence-based allocation of social and infrastructure investments. A more comprehensive version of the index (v5) is currently in progress and will be available shortly.\n    \n\n    \n\n      \n      \n        \n          Methodology ▼\n        \n        \n          The PTI v4 is a composite territorial prioritization index designed to identify the cantons and neighborhoods facing the most severe and overlapping forms of vulnerability. The underlying premise is that a territory should be deemed more deserving of intervention when it simultaneously exhibits poor access to essential services, elevated exposure to environmental hazards, physical isolation, and weak signals of economic activity.\n          The index aggregates five dimensions: travel time to the nearest school, travel time to the nearest health facility, flood exposure, road density, and nighttime light intensity. Travel times to schools and health centers serve as proxies for access to basic social services. Flood exposure captures an environmental constraint that compounds household vulnerability. Road density proxies physical connectivity and territorial integration. Nighttime light intensity is used as an indirect indicator of local economic activity and development levels.\n          Prior to aggregation, each indicator is standardized to ensure comparability across dimensions with heterogeneous units and scales. The index is then constructed through a simple additive specification. Indicators associated with more favorable territorial conditions (road density and nighttime lights) enter with a negative sign, so that higher index values consistently correspond to greater relative deprivation. Conversely, indicators reflecting disadvantage (travel times and flood exposure) contribute positively to the index.\n          The PTI v4 can therefore be interpreted as a synthetic measure of relative territorial disadvantage: the higher the score, the higher the priority assigned to the unit. Once computed, the index is discretized into priority groups (typically quintiles) to facilitate cartographic visualization and cross-territorial comparison.\n        \n      \n\n      \n      \n        \n          Inputs ▼\n        \n        \n          \n\n\n\nIndicator\nSource\n\n\n\n\nPopulation & poverty\nRGPH 2022, EHCVM †\n\n\nCanton boundaries\nShapefile canton †\n\n\nNighttime lights\nNASA VIIRS\n\n\nRelative wealth\nMeta RWI\n\n\nService accessibility\nOpenStreetMap\n\n\nRoad network\nOpenStreetMap\n\n\nFlood risk\nGFD / FATHOM\n\n\nBuilt-up density\nGHSL\n\n\n\n\n          \n            † Restricted-access data. Requests should be directed to INSEED-Togo (Institut National de la Statistique et des Études Économiques et Démographiques).\n          \n        \n      \n\n      \n      \n        \n          Results ▼\n        \n        \n\n          \n            Nighttime Light Intensity: Togo & Greater Lomé (VIIRS 2025)\n            \n              \n                \n                Annual mean VIIRS/NPP radiance (log scale) at the national level. Light concentration is driven by Lomé and a handful of secondary cities; most northern cantons register near-zero luminosity, signaling acute infrastructure deficits. Canton boundaries: INSEED-Togo.\n              \n              \n                \n                Intra-urban light distribution in Greater Lomé. Despite the city's overall dynamism, significant disparities emerge between the lit commercial core and underserved peripheral neighborhoods. Neighborhood boundaries: DAGL.\n              \n            \n          \n\n          \n            Relative Wealth Index: Canton Level (Meta RWI)\n            \n              \n              Population-weighted mean Relative Wealth Index (Meta) per canton, calibrated against the RGPH 2022. Deep red tones indicate low relative asset wealth, concentrated in the Savanes and central Kara regions. Blue tones reflect comparatively wealthier cantons, predominantly in the south. Canton names: INSEED-Togo.\n            \n          \n\n          \n            Priority Targeting Index (PTI v5): National & Greater Lomé\n            \n              \n                \n                National canton-level priority classification into five tiers (PTI v5). Priority 1 cantons (the most deprived) are concentrated in the Savanes and Kara regions, where low wealth, limited service access, and infrastructure gaps overlap. Canton names: INSEED-Togo.\n              \n              \n                \n                Neighborhood-level priority classification for Greater Lomé (PTI v5). The map reveals marked within-city heterogeneity: peri-urban and northern periphery neighborhoods concentrate the highest deprivation levels, while central and coastal areas rank among the least deprived. Neighborhood names: DAGL.\n              \n            \n          \n\n          \n            Poverty–Wealth Quadrant Analysis: Cantons (excl. Lomé)\n            \n            Each canton is positioned along two dimensions: the poverty headcount ratio FGT(0) on the vertical axis and the mean Relative Wealth Index on the horizontal axis. The four quadrants define a targeting typology. Priority I cantons (high poverty, low wealth) represent the most acute cases of combined deprivation and are primary targets for social protection interventions. For canton-level identification on this chart, please contact the author.\n          \n\n        \n      \n\n    \n  \n  \n\n  \n  \n\n    \n      Crop Yield Prediction and Optimal Cultivation Mapping in Togo\n    \n    \n      Agricultural Economics  ·  Remote Sensing  ·  Forthcoming\n    \n    \n      What should farmers grow, and where, to maximize yields? This project develops a crop-specific yield prediction tool for Togo by integrating agricultural survey data (EHCVM, national census) with satellite imagery. The goal is to produce actionable, spatially explicit recommendations that can inform agricultural extension services and food security policy."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "ecn1160d.html",
+    "href": "ecn1160d.html",
+    "title": "ECN 1160D — Rendez-vous",
     "section": "",
-    "text": "About this site"
+    "text": "Disponibilités : le mardi, de 11 h à 12 h (heure de Montréal), sur Zoom.\nChoisissez un créneau libre de 10 minutes dans le calendrier ci-dessous, puis indiquez votre prénom, votre nom, votre courriel et votre matricule. Vous recevrez une confirmation par courriel avec le lien Zoom. Si vous ne pouvez plus venir, annulez depuis ce courriel pour libérer le créneau pour un autre étudiant.\n\nSi le calendrier ne s’affiche pas, ouvrez la page de réservation."
   },
   {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "Blog",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Kodjo Aklobessi",
     "section": "",
-    "text": "Forthcoming."
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "Progressive Taxation and Intra-Household Insurance: The Added Worker Effect under Labor Income Risk"
-  },
-  {
-    "objectID": "research.html#works-in-progress",
-    "href": "research.html#works-in-progress",
-    "title": "Research",
-    "section": "",
-    "text": "Progressive Taxation and Intra-Household Insurance: The Added Worker Effect under Labor Income Risk"
-  },
-  {
-    "objectID": "research.html#publications",
-    "href": "research.html#publications",
-    "title": "Research",
-    "section": "Publications",
-    "text": "Publications\nRevisiting the Environmental Kuznets Curve: Evidence from West Africa with Yao Silvère Konan Environmental Economics, Vol. 12(1), 2021, pp. 64–75 DOI: 10.21511/ee.12(1).2021.06\n\n\nAbstract\n\nThis paper analyzes the revenue-pollution relationship by revisiting the Environmental Kuznets Curve (EKC) hypothesis for West African countries over the period of 1980–2014. The study approximates the income measurement by GDP per capita and uses carbon dioxide (CO2), nitrogen oxide (NO2), and methane emissions as various environmental quality measures. The paper uses parametric and non-parametric estimation techniques to test the EKC hypothesis. The results support the existence of the U-inverted relationship between income and methane emission, on one hand, and between income and nitrogen dioxide emission on the other. The estimates also show a mixed result for the U-inverted hypothesis between income and carbon dioxide emissions. Thus, the verification of the curve depends on the estimation techniques and the measurement of the pollutant used. The obtained results led to the conclusion that the EKC hypothesis is validated for West African countries.\n\nImpact du Conseil Agricole sur les Performances des Producteurs d’Anacarde de Côte d’Ivoire (The Impact of Agricultural Advisory Services on Cashew Producers’ Performance in Côte d’Ivoire) with Doukouré Charles Fé European Scientific Journal, Vol. 14(30), 2018, p. 292 DOI: 10.19044/esj.2018.v14n30p292\n\n\nAbstract\n\nThe cashew sector has been booming in Côte d’Ivoire for the last three years. In the face of international competition, it appeared important to improve the performance of producers in order to maintain the comparative advantages of Côte d’Ivoire. In this perspective, the agricultural advisory project was set up to train cashew farmers in good practices. This study aims to evaluate the impact of this project on their performance in terms of returns. The data used for the analysis come from the survey conducted by the National Agency for Rural Development (ANADER). The average effect was estimated through the propensity score matching method by using the kernel method. The results reveal that the advice and training support of cashew producers has led to a significant increase in yield of 22.4% on average."
-  },
-  {
-    "objectID": "research.html#citation-metrics",
-    "href": "research.html#citation-metrics",
-    "title": "Research",
-    "section": "Citation Metrics",
-    "text": "Citation Metrics\nSource: Google Scholar\n\ngs = await fetch(\"citations_gs.json\").then(r =&gt; r.json())\n\n// Summary cards\nhtml`\n&lt;div style=\"display:flex; gap:1.5rem; margin-bottom:1.8rem; flex-wrap:wrap;\"&gt;\n  &lt;div style=\"background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;\"&gt;\n    &lt;div style=\"font-size:2rem; font-weight:700;\"&gt;${gs.total_citations}&lt;/div&gt;\n    &lt;div style=\"font-size:0.82rem; opacity:0.85;\"&gt;Total Citations&lt;/div&gt;\n  &lt;/div&gt;\n  &lt;div style=\"background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;\"&gt;\n    &lt;div style=\"font-size:2rem; font-weight:700;\"&gt;${gs.h_index}&lt;/div&gt;\n    &lt;div style=\"font-size:0.82rem; opacity:0.85;\"&gt;h-index&lt;/div&gt;\n  &lt;/div&gt;\n  &lt;div style=\"background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;\"&gt;\n    &lt;div style=\"font-size:2rem; font-weight:700;\"&gt;${gs.i10_index}&lt;/div&gt;\n    &lt;div style=\"font-size:0.82rem; opacity:0.85;\"&gt;i10-index&lt;/div&gt;\n  &lt;/div&gt;\n&lt;/div&gt;`"
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "Lecturer\n\n\n\nCourse\nLevel\nTerm\n\n\n\n\nECN 1910 — Introduction to Economics\nUndergraduate\nFall 2025\n\n\n\nTeaching Assistant\n\n\n\n\n\n\n\n\nCourse\nLevel\nTerm\n\n\n\n\nECN 1050 — Introduction to Macroeconomics\nUndergraduate\nWinter 2024, Winter 2026\n\n\nECN 1070 — Mathematics for Economics I\nUndergraduate\nWinter 2025, Fall 2025\n\n\nECN 1075 — Mathematics for Economics II\nUndergraduate\nSummer 2024, Summer 2026\n\n\nECN 1700 — Economics and Globalization\nUndergraduate\nSummer 2024"
-  },
-  {
-    "objectID": "teaching.html#université-de-montréal",
-    "href": "teaching.html#université-de-montréal",
-    "title": "Teaching",
-    "section": "",
-    "text": "Lecturer\n\n\n\nCourse\nLevel\nTerm\n\n\n\n\nECN 1910 — Introduction to Economics\nUndergraduate\nFall 2025\n\n\n\nTeaching Assistant\n\n\n\n\n\n\n\n\nCourse\nLevel\nTerm\n\n\n\n\nECN 1050 — Introduction to Macroeconomics\nUndergraduate\nWinter 2024, Winter 2026\n\n\nECN 1070 — Mathematics for Economics I\nUndergraduate\nWinter 2025, Fall 2025\n\n\nECN 1075 — Mathematics for Economics II\nUndergraduate\nSummer 2024, Summer 2026\n\n\nECN 1700 — Economics and Globalization\nUndergraduate\nSummer 2024"
-  },
-  {
-    "objectID": "teaching.html#université-de-kara",
-    "href": "teaching.html#université-de-kara",
-    "title": "Teaching",
-    "section": "Université de Kara",
-    "text": "Université de Kara\nLecturer\n\n\n\n\n\n\n\n\nCourse\nLevel\nTerm\n\n\n\n\nApplied Statistical Computing: Stata, R, and Python\nUndergraduate\n2021–2023"
+    "text": "I am a PhD Candidate in Economics at the Université de Montréal. My research lies at the intersection of Family Macroeconomics, Labor Economics, and Applied Microeconometrics.\nI am an Ingénieur Statisticien Économiste (ISE), trained at ENSAE-Dakar and ENSEA-Abidjan, and an Ingénieur des Travaux Statistiques (ITS), trained at ENSEA-Abidjan.\nPrior to my PhD, I worked with international institutions including the World Bank, AFRISTAT, and INSEED on household surveys, poverty measurement, and social protection targeting in developing countries."
   },
   {
     "objectID": "togo-targeting.html",
@@ -105,11 +56,67 @@
     "text": "Results\nComing soon.\n\n← Back to Ideas & Experiments"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Kodjo Aklobessi",
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
     "section": "",
-    "text": "I am a PhD Candidate in Economics at the Université de Montréal. My research lies at the intersection of Family Macroeconomics, Labor Economics, and Applied Microeconometrics.\nI am an Ingénieur Statisticien Économiste (ISE), trained at ENSAE-Dakar and ENSEA-Abidjan, and an Ingénieur des Travaux Statistiques (ITS), trained at ENSEA-Abidjan.\nPrior to my PhD, I worked with international institutions including the World Bank, AFRISTAT, and INSEED on household surveys, poverty measurement, and social protection targeting in developing countries."
+    "text": "Étudiants du cours ECN 1160D : prendre un rendez-vous Zoom de 10 minutes."
+  },
+  {
+    "objectID": "teaching.html#université-de-montréal",
+    "href": "teaching.html#université-de-montréal",
+    "title": "Teaching",
+    "section": "Université de Montréal",
+    "text": "Université de Montréal\nLecturer\n\n\n\nCourse\nLevel\nTerm\n\n\n\n\nECN 1910 — Introduction to Economics\nUndergraduate\nFall 2025\n\n\n\nTeaching Assistant\n\n\n\n\n\n\n\n\nCourse\nLevel\nTerm\n\n\n\n\nECN 1050 — Introduction to Macroeconomics\nUndergraduate\nWinter 2024, Winter 2026\n\n\nECN 1070 — Mathematics for Economics I\nUndergraduate\nWinter 2025, Fall 2025\n\n\nECN 1075 — Mathematics for Economics II\nUndergraduate\nSummer 2024, Summer 2026\n\n\nECN 1700 — Economics and Globalization\nUndergraduate\nSummer 2024"
+  },
+  {
+    "objectID": "teaching.html#université-de-kara",
+    "href": "teaching.html#université-de-kara",
+    "title": "Teaching",
+    "section": "Université de Kara",
+    "text": "Université de Kara\nLecturer\n\n\n\n\n\n\n\n\nCourse\nLevel\nTerm\n\n\n\n\nApplied Statistical Computing: Stata, R, and Python\nUndergraduate\n2021–2023"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Progressive Taxation and Intra-Household Insurance: The Added Worker Effect under Labor Income Risk"
+  },
+  {
+    "objectID": "research.html#works-in-progress",
+    "href": "research.html#works-in-progress",
+    "title": "Research",
+    "section": "",
+    "text": "Progressive Taxation and Intra-Household Insurance: The Added Worker Effect under Labor Income Risk"
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\nRevisiting the Environmental Kuznets Curve: Evidence from West Africa with Yao Silvère Konan Environmental Economics, Vol. 12(1), 2021, pp. 64–75 DOI: 10.21511/ee.12(1).2021.06\n\n\nAbstract\n\nThis paper analyzes the revenue-pollution relationship by revisiting the Environmental Kuznets Curve (EKC) hypothesis for West African countries over the period of 1980–2014. The study approximates the income measurement by GDP per capita and uses carbon dioxide (CO2), nitrogen oxide (NO2), and methane emissions as various environmental quality measures. The paper uses parametric and non-parametric estimation techniques to test the EKC hypothesis. The results support the existence of the U-inverted relationship between income and methane emission, on one hand, and between income and nitrogen dioxide emission on the other. The estimates also show a mixed result for the U-inverted hypothesis between income and carbon dioxide emissions. Thus, the verification of the curve depends on the estimation techniques and the measurement of the pollutant used. The obtained results led to the conclusion that the EKC hypothesis is validated for West African countries.\n\nImpact du Conseil Agricole sur les Performances des Producteurs d’Anacarde de Côte d’Ivoire (The Impact of Agricultural Advisory Services on Cashew Producers’ Performance in Côte d’Ivoire) with Doukouré Charles Fé European Scientific Journal, Vol. 14(30), 2018, p. 292 DOI: 10.19044/esj.2018.v14n30p292\n\n\nAbstract\n\nThe cashew sector has been booming in Côte d’Ivoire for the last three years. In the face of international competition, it appeared important to improve the performance of producers in order to maintain the comparative advantages of Côte d’Ivoire. In this perspective, the agricultural advisory project was set up to train cashew farmers in good practices. This study aims to evaluate the impact of this project on their performance in terms of returns. The data used for the analysis come from the survey conducted by the National Agency for Rural Development (ANADER). The average effect was estimated through the propensity score matching method by using the kernel method. The results reveal that the advice and training support of cashew producers has led to a significant increase in yield of 22.4% on average."
+  },
+  {
+    "objectID": "research.html#citation-metrics",
+    "href": "research.html#citation-metrics",
+    "title": "Research",
+    "section": "Citation Metrics",
+    "text": "Citation Metrics\nSource: Google Scholar\n\ngs = await fetch(\"citations_gs.json\").then(r =&gt; r.json())\n\n// Summary cards\nhtml`\n&lt;div style=\"display:flex; gap:1.5rem; margin-bottom:1.8rem; flex-wrap:wrap;\"&gt;\n  &lt;div style=\"background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;\"&gt;\n    &lt;div style=\"font-size:2rem; font-weight:700;\"&gt;${gs.total_citations}&lt;/div&gt;\n    &lt;div style=\"font-size:0.82rem; opacity:0.85;\"&gt;Total Citations&lt;/div&gt;\n  &lt;/div&gt;\n  &lt;div style=\"background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;\"&gt;\n    &lt;div style=\"font-size:2rem; font-weight:700;\"&gt;${gs.h_index}&lt;/div&gt;\n    &lt;div style=\"font-size:0.82rem; opacity:0.85;\"&gt;h-index&lt;/div&gt;\n  &lt;/div&gt;\n  &lt;div style=\"background:#002366; color:white; border-radius:8px; padding:1rem 1.8rem; text-align:center;\"&gt;\n    &lt;div style=\"font-size:2rem; font-weight:700;\"&gt;${gs.i10_index}&lt;/div&gt;\n    &lt;div style=\"font-size:0.82rem; opacity:0.85;\"&gt;i10-index&lt;/div&gt;\n  &lt;/div&gt;\n&lt;/div&gt;`"
+  },
+  {
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Forthcoming."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
   },
   {
     "objectID": "cv.html",

@@ -1,0 +1,15 @@
+---
+title: "ECN 1160D — Rendez-vous"
+description-meta: "Prise de rendez-vous Zoom de 10 minutes avec Kodjo Aklobessi pour les étudiants du cours ECN 1160D (Université de Montréal)."
+lang: fr
+---
+
+**Disponibilités :** le mardi, de 11 h à 12 h (heure de Montréal), sur Zoom.
+
+Choisissez un créneau libre de 10 minutes dans le calendrier ci-dessous, puis indiquez votre prénom, votre nom, votre courriel et votre matricule. Vous recevrez une confirmation par courriel avec le lien Zoom. Si vous ne pouvez plus venir, annulez depuis ce courriel pour libérer le créneau pour un autre étudiant.
+
+```{=html}
+<iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1pf2rUdQ0AHWtmLAP4q2OyvKJNqrG0oO7q2zUR1E6QvTUTqZgsL2RU-RKhH0kGomBlon69Z1Df?gv=true" style="border: 0; width: 100%; height: 720px;" title="Réserver un rendez-vous ECN 1160D"></iframe>
+```
+
+Si le calendrier ne s'affiche pas, [ouvrez la page de réservation](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1pf2rUdQ0AHWtmLAP4q2OyvKJNqrG0oO7q2zUR1E6QvTUTqZgsL2RU-RKhH0kGomBlon69Z1Df?gv=true){target="_blank"}.
