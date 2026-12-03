@@ -1,5 +1,5 @@
 ---
-title: "ECN 1160D — Rendez-vous"
+title: "ECN 1160D : rendez-vous"
 subtitle: "Analyse des données économiques · Hiver 2027"
 description-meta: "Prise de rendez-vous Zoom de 10 minutes avec Kodjo Aklobessi pour les étudiants du cours ECN 1160D, Analyse des données économiques, Hiver 2027 (Université de Montréal)."
 lang: fr

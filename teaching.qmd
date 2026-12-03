@@ -4,7 +4,7 @@ description-meta: "Teaching by Kodjo Aklobessi: economics and mathematics for ec
 ---
 
 ::: {.booking-card}
-### ECN 1160D — Analyse des données économiques · Hiver 2027
+### ECN 1160D : Analyse des données économiques · Hiver 2027
 
 Étudiants du cours : rendez-vous individuels de 10 minutes sur Zoom, le mardi de 11 h à 12 h (heure de Montréal).
 
@@ -17,17 +17,17 @@ description-meta: "Teaching by Kodjo Aklobessi: economics and mathematics for ec
 
 | Course | Level | Term |
 |---|---|---|
-| ECN 1160 — Economic Data Analysis | Undergraduate | Winter 2027 |
-| ECN 1910 — Introduction to Economics | Undergraduate | Fall 2025 |
+| ECN 1160: Economic Data Analysis | Undergraduate | Winter 2027 |
+| ECN 1910: Introduction to Economics | Undergraduate | Fall 2025 |
 
 **Teaching Assistant**
 
 | Course | Level | Term |
 |---|---|---|
-| ECN 1050 — Introduction to Macroeconomics | Undergraduate | Winter 2024, Winter 2026 |
-| ECN 1070 — Mathematics for Economics I | Undergraduate | Winter 2025, Fall 2025 |
-| ECN 1075 — Mathematics for Economics II | Undergraduate | Summer 2024, Summer 2026 |
-| ECN 1700 — Economics and Globalization | Undergraduate | Summer 2024 |
+| ECN 1050: Introduction to Macroeconomics | Undergraduate | Winter 2024, Winter 2026 |
+| ECN 1070: Mathematics for Economics I | Undergraduate | Winter 2025, Fall 2025 |
+| ECN 1075: Mathematics for Economics II | Undergraduate | Summer 2024, Summer 2026 |
+| ECN 1700: Economics and Globalization | Undergraduate | Summer 2024 |
 
 
 ## Université de Kara
