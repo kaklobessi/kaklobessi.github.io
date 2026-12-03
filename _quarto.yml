@@ -4,6 +4,7 @@ project:
   resources:
     - citations_gs.json
     - Photo_AKLOBESSI.jpg
+    - Photo_AKLOBESSI_rond.jpg
 
 website:
   title: "Kodjo Aklobessi"

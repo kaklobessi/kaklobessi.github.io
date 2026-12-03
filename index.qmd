@@ -5,7 +5,7 @@ description-meta: "Kodjo Aklobessi, PhD Candidate in Economics at Université de
 title-prefix: ""
 about:
   template: trestles
-  image: Photo_AKLOBESSI.jpg
+  image: Photo_AKLOBESSI_rond.jpg
   image-shape: round
   links:
     - icon: envelope
