@@ -139,3 +139,75 @@ hr {
   padding: 1rem 2rem;
 }
 
+
+/* ── Appointment booking (ECN 1160D) ─────────────────────── */
+.booking-card {
+  border: 1px solid rgba(0, 35, 102, 0.18);
+  border-left: 6px solid #002366;
+  background: rgba(0, 35, 102, 0.05);
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.booking-card h3 {
+  margin-top: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #002366;
+}
+
+.booking-card p {
+  text-align: left;
+}
+
+.booking-card p:last-child {
+  margin-bottom: 0;
+}
+
+.booking-facts ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.8rem 1.5rem;
+}
+
+.booking-facts li strong {
+  display: block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #5a6b8c;
+}
+
+a.btn-booking {
+  display: inline-block;
+  background: #002366;
+  color: #ffffff !important;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 0.65rem 1.6rem;
+  border-radius: 6px;
+  text-decoration: none !important;
+  transition: background 0.2s;
+}
+
+a.btn-booking:hover {
+  background: #0b3a8f;
+}
+
+.quarto-dark .booking-card {
+  border-color: rgba(143, 179, 255, 0.25);
+  border-left-color: #8fb3ff;
+  background: rgba(143, 179, 255, 0.08);
+}
+
+.quarto-dark .booking-card h3 {
+  color: #cfe0ff;
+}
+
+.quarto-dark .booking-facts li strong {
+  color: #9fb3d9;
+}

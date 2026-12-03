@@ -3,8 +3,12 @@ title: "Teaching"
 description-meta: "Teaching by Kodjo Aklobessi: economics and mathematics for economics at Université de Montréal, and applied statistical computing (Stata, R, Python) at Université de Kara."
 ---
 
-::: {.callout-note appearance="simple"}
-**Étudiants du cours ECN 1160D :** [prendre un rendez-vous Zoom de 10 minutes](ecn1160d.qmd).
+::: {.booking-card}
+### ECN 1160D — Analyse des données économiques · Hiver 2027
+
+Étudiants du cours : rendez-vous individuels de 10 minutes sur Zoom, le mardi de 11 h à 12 h (heure de Montréal).
+
+[Prendre rendez-vous →](ecn1160d.qmd){.btn-booking}
 :::
 
 ## Université de Montréal
@@ -13,6 +17,7 @@ description-meta: "Teaching by Kodjo Aklobessi: economics and mathematics for ec
 
 | Course | Level | Term |
 |---|---|---|
+| ECN 1160 — Economic Data Analysis | Undergraduate | Winter 2027 |
 | ECN 1910 — Introduction to Economics | Undergraduate | Fall 2025 |
 
 **Teaching Assistant**
