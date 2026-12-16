@@ -7,7 +7,7 @@ lang: fr
 
 ::: {.booking-card}
 ::: {.booking-facts}
-- **Quand** Le mardi, de 11 h à 12 h (heure de Montréal)
+- **Quand** Le mardi, de 11 h à 12 h (heure de Montréal), à partir du 5 janvier 2027
 - **Durée** 10 minutes par étudiant
 - **Où** Sur Zoom (lien dans le courriel de confirmation)
 - **À indiquer** Prénom, nom, courriel et matricule
